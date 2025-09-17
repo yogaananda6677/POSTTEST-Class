@@ -155,4 +155,45 @@ class TabelPembayaranByCard:
         pass
     
     def getTotalHarga(self):
+
         pass
+
+
+obj_hitung = HitungPembayaran("M001", "Nasi Goreng", 20000, 2, 40000)
+print("HitungPembayaran:", obj_hitung.__dict__)
+
+
+obj_tunai = pembayaranTunai("M002", "Ayam Bakar", 25000, 1, 25000)
+print("pembayaranTunai:", obj_tunai.__dict__)
+
+
+obj_card = pembayaranByCard("M003", "Es Teh Manis", 5000, 3, 15000)
+print("pembayaranByCard:", obj_card.__dict__)
+
+
+obj_tabelHitung = TabelHitungPembayaran("M004", "Mie Ayam", 12000, 2, 24000)
+print("TabelHitungPembayaran:", obj_tabelHitung.__dict__)
+
+
+obj_cetakStruk = CetakStruk()
+print("CetakStruk:", obj_cetakStruk.__dict__)
+
+
+obj_main = Main()
+print("Main:", obj_main.__dict__)
+
+
+obj_login = LoginKasir("admin", "1234")
+print("LoginKasir:", obj_login.__dict__)
+
+
+obj_koneksi = KoneksiDatabase("localhost", "dbKasir", "root", "password")
+print("KoneksiDatabase:", obj_koneksi.__dict__)
+
+
+obj_tcetak = TcetakStruk("S001", 60000)
+print("TcetakStruk:", obj_tcetak.__dict__)
+
+
+obj_tabelCard = TabelPembayaranByCard("C001", "Debit", "BCA", 150000)
+print("TabelPembayaranByCard:", obj_tabelCard.__dict__)
